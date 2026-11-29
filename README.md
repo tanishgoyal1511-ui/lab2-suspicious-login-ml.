@@ -1,7 +1,7 @@
 # Lab 2: Detecting Suspicious Login Activity Using Machine Learning
 
 Course: ENSP355 AI in Cyber Security | K.R. Mangalam University
-Name: _your name_  |  Roll No: _your roll no_
+Name: Tanishq |  Roll No:2401010299
 
 ## Overview
 A Decision Tree classifies login records as Normal or Suspicious, and K-Means groups similar records.
